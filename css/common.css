@@ -1,0 +1,36 @@
+section:not(.section_1, .section_4, .section_5){
+    padding: 150px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .wrap section{
+        padding: 60px 20px;
+    }
+    
+}
+
+.title_wrap_1 h3,
+.title_wrap_2 h3,
+.title_wrap_3 h3{
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.title_wrap_2 p,
+.title_wrap_3 p,
+.con_title_3 p,
+.title_wrap_4 p{
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: -1px;
+    line-height: 25px;
+    opacity: 0.7;
+}
+
+.title_wrap_4 h3,
+.section_5 h3{
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
